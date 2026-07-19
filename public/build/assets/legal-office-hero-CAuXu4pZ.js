@@ -1,0 +1,1 @@
+var e=`/build/assets/legal-office-hero-BZ0wsO3G.webp`;export{e as t};

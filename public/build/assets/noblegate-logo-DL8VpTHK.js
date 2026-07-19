@@ -1,0 +1,1 @@
+var e=`/build/assets/noblegate-logo-DOg1RyXQ.webp`;export{e as t};

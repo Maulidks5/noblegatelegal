@@ -1,0 +1,1 @@
+var e=`/build/assets/legal-advisory-meeting-Bs16SgEP.webp`;export{e as t};

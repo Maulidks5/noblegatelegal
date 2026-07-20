@@ -51,37 +51,37 @@ export default function Home({ pageContent = null, featuredServices = [], featur
                     <div className="absolute inset-0 bg-gradient-to-t from-navy/38 via-transparent to-navy/8" />
                     <div className="absolute inset-y-0 left-0 w-[58%] bg-gradient-to-r from-navy/36 to-transparent" />
                 </div>
-                <div className="relative site-container flex min-h-[620px] flex-col justify-center py-20 sm:min-h-[660px] lg:min-h-[680px] lg:py-24">
+                <div className="relative site-container flex min-h-[520px] flex-col justify-center py-14 sm:min-h-[660px] sm:py-20 lg:min-h-[680px] lg:py-24">
                     <div className="max-w-3xl">
-                        <div className="inline-flex items-center gap-3 border-l-2 border-gold bg-white/8 px-4 py-2.5 text-gold backdrop-blur-sm">
-                            <span className="h-px w-10 bg-gold" />
-                            <span className="text-xs font-medium uppercase tracking-[0.3em]">{content.hero_eyebrow || 'Zanzibar - Tanzania Law Firm'}</span>
+                        <div className="inline-flex items-center gap-2 border-l-2 border-gold bg-white/8 px-3 py-2 sm:gap-3 sm:px-4 sm:py-2.5 text-gold backdrop-blur-sm">
+                            <span className="h-px w-6 bg-gold sm:w-10" />
+                            <span className="text-[.62rem] font-medium uppercase tracking-[0.22em] sm:text-xs sm:tracking-[0.3em]">{content.hero_eyebrow || 'Zanzibar - Tanzania Law Firm'}</span>
                         </div>
-                        <h1 className="mt-7 max-w-3xl font-display text-[2.6rem] font-semibold leading-[1.06] text-white sm:text-5xl lg:text-6xl xl:text-[4.2rem]">
+                        <h1 className="mt-5 max-w-3xl font-display text-[2.15rem] font-semibold leading-[1.06] text-white sm:text-5xl lg:text-6xl xl:text-[4.2rem]">
                             {content.hero_title || 'Trusted legal counsel for business, investment and dispute resolution.'}
                         </h1>
-                        <p className="mt-6 max-w-2xl text-base leading-relaxed text-white/78 sm:text-lg">
+                        <p className="mt-4 max-w-2xl text-sm leading-6 sm:mt-6 sm:text-lg sm:leading-relaxed text-white/78">
                             {content.hero_subtitle || 'Noblegate Legal provides practical, confidential and result-oriented legal services for individuals, businesses, investors and corporate entities across Zanzibar and Tanzania.'}
                         </p>
-                        <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
+                        <div className="mt-6 flex flex-col gap-2 sm:mt-8 sm:flex-row sm:flex-wrap sm:gap-4">
                             <Link
                                 href={localizedPath('/online-services', locale)}
-                                className="inline-flex items-center justify-center gap-2 bg-gold px-7 py-4 text-sm font-semibold text-navy shadow-[0_14px_35px_-18px_rgba(185,146,94,0.8)] transition hover:bg-gold-light"
+                                className="inline-flex items-center justify-center gap-2 bg-gold px-5 py-3 text-xs sm:px-7 sm:py-4 sm:text-sm font-semibold text-navy shadow-[0_14px_35px_-18px_rgba(185,146,94,0.8)] transition hover:bg-gold-light"
                             >
                                 {content.primary_cta_label || 'Book a Confidential Consultation'} <ArrowRight className="h-4 w-4" />
                             </Link>
                             <Link
                                 href={localizedPath('/services', locale)}
-                                className="inline-flex items-center justify-center gap-2 border border-white/35 bg-navy/20 px-7 py-4 text-sm font-semibold text-white backdrop-blur-sm transition hover:border-gold hover:text-gold"
+                                className="inline-flex items-center justify-center gap-2 border border-white/35 bg-navy/20 px-5 py-3 text-xs sm:px-7 sm:py-4 sm:text-sm font-semibold text-white backdrop-blur-sm transition hover:border-gold hover:text-gold"
                             >
                                 {content.secondary_cta_label || 'Explore Our Services'}
                             </Link>
                         </div>
-                        <div className="mt-9 flex items-center gap-4 border-t border-white/18 pt-5">
-                            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-gold/55 text-gold">
+                        <div className="mt-6 flex items-center gap-3 border-t border-white/18 pt-4 sm:mt-9 sm:gap-4 sm:pt-5">
+                            <span className="flex h-8 w-8 shrink-0 sm:h-9 sm:w-9 items-center justify-center rounded-full border border-gold/55 text-gold">
                                 <ShieldCheck className="h-4 w-4" strokeWidth={1.5} />
                             </span>
-                            <p className="text-xs font-semibold uppercase leading-relaxed tracking-[0.16em] text-white/70">
+                            <p className="text-[.62rem] font-semibold uppercase leading-relaxed tracking-[0.12em] sm:text-xs sm:tracking-[0.16em] text-white/70">
                                 {content.hero_trust_line || 'Zanzibar, Tanzania • Confidential consultations'}
                             </p>
                         </div>
@@ -191,9 +191,9 @@ export default function Home({ pageContent = null, featuredServices = [], featur
                             </div>
                             <Link href={localizedPath('/legal-insights', locale)} className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-gold">{locale === 'sw' ? 'Angalia masomo yote' : 'View all insights'} <ArrowRight className="h-4 w-4" /></Link>
                         </div>
-                        <div className="mt-10 grid gap-6 md:grid-cols-3">
+                        <div className="mt-10 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-3 md:gap-6 md:overflow-visible md:pb-0">
                             {featuredInsights.map((insight) => (
-                                <Link key={insight.slug} href={localizedPath(`/legal-insights/${insight.slug}`, locale)} className="group overflow-hidden border border-navy/10 bg-white shadow-[0_18px_50px_-38px_rgba(10,35,66,.5)]">
+                                <Link key={insight.slug} href={localizedPath(`/legal-insights/${insight.slug}`, locale)} className="group min-w-full snap-center overflow-hidden border border-navy/10 bg-white shadow-[0_18px_50px_-38px_rgba(10,35,66,.5)] md:min-w-0">
                                     {insight.cover_image ? <img loading="lazy" decoding="async" src={insight.cover_image} alt="" className="h-48 w-full object-cover transition duration-500 group-hover:scale-[1.02]" /> : <div className="h-2 bg-gold" />}
                                     <div className="p-6"><p className="text-[.65rem] font-semibold uppercase tracking-[.16em] text-gold">{insight.category} · {insight.published_at}</p><h3 className="mt-3 font-display text-xl font-semibold text-navy group-hover:text-gold">{insight.title}</h3><p className="mt-3 line-clamp-3 text-sm leading-relaxed text-muted-copy">{insight.excerpt}</p></div>
                                 </Link>

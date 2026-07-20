@@ -1,33 +1,33 @@
 {
-  "_AdminLayout-DxINHv7L.js": {
-    "file": "assets/AdminLayout-DxINHv7L.js",
+  "_AdminLayout-D66n3bUb.js": {
+    "file": "assets/AdminLayout-D66n3bUb.js",
     "name": "AdminLayout",
     "imports": [
       "resources/js/app.tsx",
-      "_Icons-4OKzP6A7.js",
+      "_Icons-BwKk_KSH.js",
       "_noblegate-logo-DL8VpTHK.js"
     ]
   },
-  "_Icons-4OKzP6A7.js": {
-    "file": "assets/Icons-4OKzP6A7.js",
+  "_Icons-BwKk_KSH.js": {
+    "file": "assets/Icons-BwKk_KSH.js",
     "name": "Icons",
     "imports": [
       "resources/js/app.tsx"
     ]
   },
-  "_MotionFade-Cp8vzpjP.js": {
-    "file": "assets/MotionFade-Cp8vzpjP.js",
+  "_MotionFade-zp5E4S5f.js": {
+    "file": "assets/MotionFade-zp5E4S5f.js",
     "name": "MotionFade",
     "imports": [
       "resources/js/app.tsx"
     ]
   },
-  "_Navbar-D_qGMD--.js": {
-    "file": "assets/Navbar-D_qGMD--.js",
+  "_Navbar-B38rIdju.js": {
+    "file": "assets/Navbar-B38rIdju.js",
     "name": "Navbar",
     "imports": [
       "resources/js/app.tsx",
-      "_Icons-4OKzP6A7.js",
+      "_Icons-BwKk_KSH.js",
       "_noblegate-logo-DL8VpTHK.js"
     ],
     "assets": [
@@ -55,15 +55,15 @@
       "assets/noblegate-logo-DOg1RyXQ.webp"
     ]
   },
-  "_serviceIcons-Dg8ptMj2.js": {
-    "file": "assets/serviceIcons-Dg8ptMj2.js",
+  "_serviceIcons-k-tdLLQH.js": {
+    "file": "assets/serviceIcons-k-tdLLQH.js",
     "name": "serviceIcons",
     "imports": [
-      "_Icons-4OKzP6A7.js"
+      "_Icons-BwKk_KSH.js"
     ]
   },
   "resources/css/app.css": {
-    "file": "assets/app-CSq5VmO7.css",
+    "file": "assets/app-DvsMDRsp.css",
     "name": "app",
     "names": [
       "app.css"
@@ -96,16 +96,16 @@
     "src": "resources/js/Assets/zanzibar-office.webp"
   },
   "resources/js/Pages/About.tsx": {
-    "file": "assets/About-oOHmgBbu.js",
+    "file": "assets/About-Bq2D-O5d.js",
     "name": "About",
     "src": "resources/js/Pages/About.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
       "_legal-office-hero-CAuXu4pZ.js",
-      "_Icons-4OKzP6A7.js",
-      "_Navbar-D_qGMD--.js",
-      "_MotionFade-Cp8vzpjP.js"
+      "_Icons-BwKk_KSH.js",
+      "_Navbar-B38rIdju.js",
+      "_MotionFade-zp5E4S5f.js"
     ],
     "assets": [
       "assets/zanzibar-office-CeoTRy1e.webp",
@@ -113,77 +113,77 @@
     ]
   },
   "resources/js/Pages/Admin/ContactEnquiriesIndex.tsx": {
-    "file": "assets/ContactEnquiriesIndex-Cppz6gzJ.js",
+    "file": "assets/ContactEnquiriesIndex-D2Dz6kZd.js",
     "name": "ContactEnquiriesIndex",
     "src": "resources/js/Pages/Admin/ContactEnquiriesIndex.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_AdminLayout-DxINHv7L.js"
+      "_AdminLayout-D66n3bUb.js"
     ]
   },
   "resources/js/Pages/Admin/ContactEnquiryShow.tsx": {
-    "file": "assets/ContactEnquiryShow-BJ2xza1N.js",
+    "file": "assets/ContactEnquiryShow-DKakUgLX.js",
     "name": "ContactEnquiryShow",
     "src": "resources/js/Pages/Admin/ContactEnquiryShow.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_AdminLayout-DxINHv7L.js"
+      "_AdminLayout-D66n3bUb.js"
     ]
   },
   "resources/js/Pages/Admin/Dashboard.tsx": {
-    "file": "assets/Dashboard-BgP2hteD.js",
+    "file": "assets/Dashboard-BfX2di5o.js",
     "name": "Dashboard",
     "src": "resources/js/Pages/Admin/Dashboard.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_AdminLayout-DxINHv7L.js"
+      "_AdminLayout-D66n3bUb.js"
     ]
   },
   "resources/js/Pages/Admin/LegalInsightCategories.tsx": {
-    "file": "assets/LegalInsightCategories-C05O6QSU.js",
+    "file": "assets/LegalInsightCategories-Bh3QGzP9.js",
     "name": "LegalInsightCategories",
     "src": "resources/js/Pages/Admin/LegalInsightCategories.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_AdminLayout-DxINHv7L.js"
+      "_AdminLayout-D66n3bUb.js"
     ]
   },
   "resources/js/Pages/Admin/LegalInsightComments.tsx": {
-    "file": "assets/LegalInsightComments-BTYYXhSe.js",
+    "file": "assets/LegalInsightComments-OdLvsWyG.js",
     "name": "LegalInsightComments",
     "src": "resources/js/Pages/Admin/LegalInsightComments.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_AdminLayout-DxINHv7L.js"
+      "_AdminLayout-D66n3bUb.js"
     ]
   },
   "resources/js/Pages/Admin/LegalInsightForm.tsx": {
-    "file": "assets/LegalInsightForm-CkhfUHff.js",
+    "file": "assets/LegalInsightForm-BbaV32qh.js",
     "name": "LegalInsightForm",
     "src": "resources/js/Pages/Admin/LegalInsightForm.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_AdminLayout-DxINHv7L.js"
+      "_AdminLayout-D66n3bUb.js"
     ]
   },
   "resources/js/Pages/Admin/LegalInsightsIndex.tsx": {
-    "file": "assets/LegalInsightsIndex-DhKsFuZs.js",
+    "file": "assets/LegalInsightsIndex-B4g4Kudo.js",
     "name": "LegalInsightsIndex",
     "src": "resources/js/Pages/Admin/LegalInsightsIndex.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_AdminLayout-DxINHv7L.js"
+      "_AdminLayout-D66n3bUb.js"
     ]
   },
   "resources/js/Pages/Admin/Login.tsx": {
-    "file": "assets/Login-BoH1IfIZ.js",
+    "file": "assets/Login-Cjxc74am.js",
     "name": "Login",
     "src": "resources/js/Pages/Admin/Login.tsx",
     "isDynamicEntry": true,
@@ -193,171 +193,171 @@
     ]
   },
   "resources/js/Pages/Admin/OnlineRequestShow.tsx": {
-    "file": "assets/OnlineRequestShow-Cd6VacDB.js",
+    "file": "assets/OnlineRequestShow-MIyVz2-e.js",
     "name": "OnlineRequestShow",
     "src": "resources/js/Pages/Admin/OnlineRequestShow.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_AdminLayout-DxINHv7L.js"
+      "_AdminLayout-D66n3bUb.js"
     ]
   },
   "resources/js/Pages/Admin/OnlineRequestsIndex.tsx": {
-    "file": "assets/OnlineRequestsIndex-BDJUuxEl.js",
+    "file": "assets/OnlineRequestsIndex-DGqB3dgM.js",
     "name": "OnlineRequestsIndex",
     "src": "resources/js/Pages/Admin/OnlineRequestsIndex.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_AdminLayout-DxINHv7L.js"
+      "_AdminLayout-D66n3bUb.js"
     ]
   },
   "resources/js/Pages/Admin/PageContentForm.tsx": {
-    "file": "assets/PageContentForm-ZLN1Ky8l.js",
+    "file": "assets/PageContentForm-GwzIbDbY.js",
     "name": "PageContentForm",
     "src": "resources/js/Pages/Admin/PageContentForm.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_AdminLayout-DxINHv7L.js"
+      "_AdminLayout-D66n3bUb.js"
     ]
   },
   "resources/js/Pages/Admin/PagesIndex.tsx": {
-    "file": "assets/PagesIndex-DfDgl7Xe.js",
+    "file": "assets/PagesIndex-BMbS2XEG.js",
     "name": "PagesIndex",
     "src": "resources/js/Pages/Admin/PagesIndex.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_AdminLayout-DxINHv7L.js"
+      "_AdminLayout-D66n3bUb.js"
     ]
   },
   "resources/js/Pages/Admin/Profile.tsx": {
-    "file": "assets/Profile-CnvqjKrT.js",
+    "file": "assets/Profile-DvE0c1Zm.js",
     "name": "Profile",
     "src": "resources/js/Pages/Admin/Profile.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_AdminLayout-DxINHv7L.js"
+      "_AdminLayout-D66n3bUb.js"
     ]
   },
   "resources/js/Pages/Admin/RequestArchive.tsx": {
-    "file": "assets/RequestArchive-CIeSKjqC.js",
+    "file": "assets/RequestArchive-gIWNaCFz.js",
     "name": "RequestArchive",
     "src": "resources/js/Pages/Admin/RequestArchive.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_AdminLayout-DxINHv7L.js"
+      "_AdminLayout-D66n3bUb.js"
     ]
   },
   "resources/js/Pages/Admin/ResponseTemplates.tsx": {
-    "file": "assets/ResponseTemplates-21H-kS_1.js",
+    "file": "assets/ResponseTemplates-C7yM7GlJ.js",
     "name": "ResponseTemplates",
     "src": "resources/js/Pages/Admin/ResponseTemplates.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_AdminLayout-DxINHv7L.js"
+      "_AdminLayout-D66n3bUb.js"
     ]
   },
   "resources/js/Pages/Admin/ServiceForm.tsx": {
-    "file": "assets/ServiceForm-Db8R5vK9.js",
+    "file": "assets/ServiceForm-D-lq3zug.js",
     "name": "ServiceForm",
     "src": "resources/js/Pages/Admin/ServiceForm.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_AdminLayout-DxINHv7L.js",
-      "_serviceIcons-Dg8ptMj2.js"
+      "_AdminLayout-D66n3bUb.js",
+      "_serviceIcons-k-tdLLQH.js"
     ]
   },
   "resources/js/Pages/Admin/ServicesIndex.tsx": {
-    "file": "assets/ServicesIndex-D3YHVrxz.js",
+    "file": "assets/ServicesIndex-Cy2HNh8Z.js",
     "name": "ServicesIndex",
     "src": "resources/js/Pages/Admin/ServicesIndex.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_AdminLayout-DxINHv7L.js",
-      "_serviceIcons-Dg8ptMj2.js"
+      "_AdminLayout-D66n3bUb.js",
+      "_serviceIcons-k-tdLLQH.js"
     ]
   },
   "resources/js/Pages/Admin/Settings.tsx": {
-    "file": "assets/Settings-Dgl0lhUq.js",
+    "file": "assets/Settings-Oc59gnVN.js",
     "name": "Settings",
     "src": "resources/js/Pages/Admin/Settings.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_AdminLayout-DxINHv7L.js"
+      "_AdminLayout-D66n3bUb.js"
     ]
   },
   "resources/js/Pages/Admin/TeamMemberForm.tsx": {
-    "file": "assets/TeamMemberForm-CzD2D2uK.js",
+    "file": "assets/TeamMemberForm-D-qxg3ad.js",
     "name": "TeamMemberForm",
     "src": "resources/js/Pages/Admin/TeamMemberForm.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_AdminLayout-DxINHv7L.js"
+      "_AdminLayout-D66n3bUb.js"
     ]
   },
   "resources/js/Pages/Admin/TeamMembersIndex.tsx": {
-    "file": "assets/TeamMembersIndex-QmEFyVeo.js",
+    "file": "assets/TeamMembersIndex-CTIMTzUH.js",
     "name": "TeamMembersIndex",
     "src": "resources/js/Pages/Admin/TeamMembersIndex.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_AdminLayout-DxINHv7L.js"
+      "_AdminLayout-D66n3bUb.js"
     ]
   },
   "resources/js/Pages/Admin/UserForm.tsx": {
-    "file": "assets/UserForm-D9_tC_1s.js",
+    "file": "assets/UserForm-B4kZwO4k.js",
     "name": "UserForm",
     "src": "resources/js/Pages/Admin/UserForm.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_AdminLayout-DxINHv7L.js"
+      "_AdminLayout-D66n3bUb.js"
     ]
   },
   "resources/js/Pages/Admin/UsersIndex.tsx": {
-    "file": "assets/UsersIndex-DVK_38Q5.js",
+    "file": "assets/UsersIndex-C_1MQXkq.js",
     "name": "UsersIndex",
     "src": "resources/js/Pages/Admin/UsersIndex.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_AdminLayout-DxINHv7L.js"
+      "_AdminLayout-D66n3bUb.js"
     ]
   },
   "resources/js/Pages/Contact.tsx": {
-    "file": "assets/Contact--OMDZbOF.js",
+    "file": "assets/Contact-qZpLYQci.js",
     "name": "Contact",
     "src": "resources/js/Pages/Contact.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_Icons-4OKzP6A7.js",
-      "_Navbar-D_qGMD--.js",
-      "_MotionFade-Cp8vzpjP.js"
+      "_Icons-BwKk_KSH.js",
+      "_Navbar-B38rIdju.js",
+      "_MotionFade-zp5E4S5f.js"
     ]
   },
   "resources/js/Pages/Home.tsx": {
-    "file": "assets/Home-gAD0gqIQ.js",
+    "file": "assets/Home-CXUqaVOK.js",
     "name": "Home",
     "src": "resources/js/Pages/Home.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
       "_legal-office-hero-CAuXu4pZ.js",
-      "_Icons-4OKzP6A7.js",
-      "_Navbar-D_qGMD--.js",
-      "_MotionFade-Cp8vzpjP.js",
-      "_serviceIcons-Dg8ptMj2.js"
+      "_Icons-BwKk_KSH.js",
+      "_Navbar-B38rIdju.js",
+      "_MotionFade-zp5E4S5f.js",
+      "_serviceIcons-k-tdLLQH.js"
     ],
     "assets": [
       "assets/noblegate-office-work-CcWotbkM.webp",
@@ -365,15 +365,15 @@
     ]
   },
   "resources/js/Pages/InvestmentAdvisory.tsx": {
-    "file": "assets/InvestmentAdvisory-COjgfOR-.js",
+    "file": "assets/InvestmentAdvisory-B3nbnWkT.js",
     "name": "InvestmentAdvisory",
     "src": "resources/js/Pages/InvestmentAdvisory.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
       "_legal-office-hero-CAuXu4pZ.js",
-      "_Navbar-D_qGMD--.js",
-      "_MotionFade-Cp8vzpjP.js",
+      "_Navbar-B38rIdju.js",
+      "_MotionFade-zp5E4S5f.js",
       "_legal-advisory-meeting-C7uKUM6-.js"
     ],
     "assets": [
@@ -382,48 +382,48 @@
     ]
   },
   "resources/js/Pages/LegalInsights/Index.tsx": {
-    "file": "assets/Index-aWWGw0NK.js",
+    "file": "assets/Index-BoQmn4AX.js",
     "name": "Index",
     "src": "resources/js/Pages/LegalInsights/Index.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_Icons-4OKzP6A7.js",
-      "_Navbar-D_qGMD--.js"
+      "_Icons-BwKk_KSH.js",
+      "_Navbar-B38rIdju.js"
     ]
   },
   "resources/js/Pages/LegalInsights/Show.tsx": {
-    "file": "assets/Show-BO-FcU4E.js",
+    "file": "assets/Show-CZB-N1Y3.js",
     "name": "Show",
     "src": "resources/js/Pages/LegalInsights/Show.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_Icons-4OKzP6A7.js",
-      "_Navbar-D_qGMD--.js"
+      "_Icons-BwKk_KSH.js",
+      "_Navbar-B38rIdju.js"
     ]
   },
   "resources/js/Pages/NotFound.tsx": {
-    "file": "assets/NotFound-DD7pOl7m.js",
+    "file": "assets/NotFound-D5j9pw5m.js",
     "name": "NotFound",
     "src": "resources/js/Pages/NotFound.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_Navbar-D_qGMD--.js"
+      "_Navbar-B38rIdju.js"
     ]
   },
   "resources/js/Pages/OnlineServices.tsx": {
-    "file": "assets/OnlineServices-Ds4Gu9Lw.js",
+    "file": "assets/OnlineServices-BSVr5SmH.js",
     "name": "OnlineServices",
     "src": "resources/js/Pages/OnlineServices.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
       "_legal-office-hero-CAuXu4pZ.js",
-      "_Icons-4OKzP6A7.js",
-      "_Navbar-D_qGMD--.js",
-      "_MotionFade-Cp8vzpjP.js",
+      "_Icons-BwKk_KSH.js",
+      "_Navbar-B38rIdju.js",
+      "_MotionFade-zp5E4S5f.js",
       "_legal-advisory-meeting-C7uKUM6-.js"
     ],
     "assets": [
@@ -432,51 +432,51 @@
     ]
   },
   "resources/js/Pages/PracticeArea.tsx": {
-    "file": "assets/PracticeArea-CirDn8Rf.js",
+    "file": "assets/PracticeArea-C33K0IHw.js",
     "name": "PracticeArea",
     "src": "resources/js/Pages/PracticeArea.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
       "_legal-office-hero-CAuXu4pZ.js",
-      "_Icons-4OKzP6A7.js",
-      "_Navbar-D_qGMD--.js",
-      "_MotionFade-Cp8vzpjP.js",
-      "_serviceIcons-Dg8ptMj2.js"
+      "_Icons-BwKk_KSH.js",
+      "_Navbar-B38rIdju.js",
+      "_MotionFade-zp5E4S5f.js",
+      "_serviceIcons-k-tdLLQH.js"
     ],
     "assets": [
       "assets/legal-office-hero-BZ0wsO3G.webp"
     ]
   },
   "resources/js/Pages/Services.tsx": {
-    "file": "assets/Services-DPrwXdHE.js",
+    "file": "assets/Services-BmR0iRy6.js",
     "name": "Services",
     "src": "resources/js/Pages/Services.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_Icons-4OKzP6A7.js",
-      "_Navbar-D_qGMD--.js",
-      "_MotionFade-Cp8vzpjP.js",
-      "_serviceIcons-Dg8ptMj2.js"
+      "_Icons-BwKk_KSH.js",
+      "_Navbar-B38rIdju.js",
+      "_MotionFade-zp5E4S5f.js",
+      "_serviceIcons-k-tdLLQH.js"
     ]
   },
   "resources/js/Pages/Team.tsx": {
-    "file": "assets/Team-BDZ4hPvE.js",
+    "file": "assets/Team-C4soRn1W.js",
     "name": "Team",
     "src": "resources/js/Pages/Team.tsx",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.tsx",
-      "_Navbar-D_qGMD--.js",
-      "_MotionFade-Cp8vzpjP.js"
+      "_Navbar-B38rIdju.js",
+      "_MotionFade-zp5E4S5f.js"
     ],
     "assets": [
       "assets/legal-team-Bpdp9X3s.webp"
     ]
   },
   "resources/js/app.tsx": {
-    "file": "assets/app-7sIBpLDm.js",
+    "file": "assets/app-Czc44O2B.js",
     "name": "app",
     "src": "resources/js/app.tsx",
     "isEntry": true,
@@ -516,7 +516,7 @@
       "resources/js/Pages/Team.tsx"
     ],
     "css": [
-      "assets/app-CSq5VmO7.css"
+      "assets/app-DvsMDRsp.css"
     ]
   }
 }

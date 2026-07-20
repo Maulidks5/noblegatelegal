@@ -1,0 +1,1 @@
+import{t as e}from"./app-Bsu_szvW.js";var t=e();function n({delay:e=0,className:n,children:r,...i}){return(0,t.jsx)(`div`,{className:n,...i,children:r})}export{n as t};
